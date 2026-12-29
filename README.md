@@ -109,11 +109,11 @@ Sistem berbasis web *mobile-first* yang dirancang untuk mencatat kehadiran pegaw
 Aplikasi Absensi Karyawan ini dikembangkan oleh:
 
 * **Karsa Utama Karya**
-* **Zhafira Berkah Abadi**
+* [**Mbah-Noto**](https://github.com/mbah-noto)
 
 ---
 
 ## 📄 Lisensi
 
 Hak Cipta © 2026 **Karsa Utama Karya & Zhafira Berkah Abadi**.\
-Seluruh hak dilindungi. Penggunaan, modifikasi, dan distribusi sistem ini tunduk pada kesepakatan internal antara pihak pengembang dan **Sinar Kelabu Caffe**.
+Seluruh hak dilindungi. Penggunaan, modifikasi, dan distribusi sistem ini tunduk pada kesepakatan internal antara pihak pengembang dan **Zhafira Berkah Abadi**.
